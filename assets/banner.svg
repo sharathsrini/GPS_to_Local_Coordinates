@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
+  <title id="t">GPS to Local Coordinates</title>
+  <desc id="d">Turning latitude and longitude into metres a vehicle can drive on</desc>
+  <defs>
+    <radialGradient id="g" cx="80%" cy="50%" r="60%"><stop offset="0" stop-color="#1b2a4a"/><stop offset="1" stop-color="#0e1116"/></radialGradient>
+    <style>
+.k{font:600 15px 'Avenir Next',Avenir,'Nunito Sans','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif;fill:#9aa3b2}
+.t{font:700 50px 'Avenir Next',Avenir,'Nunito Sans','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif;fill:#eef1f6;letter-spacing:-1.2px}
+.s{font:500 20px 'Avenir Next',Avenir,'Nunito Sans','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif;fill:#9aa3b2}
+.c{font:600 13px 'JetBrains Mono','SF Mono',Menlo,Consolas,monospace;fill:#eef1f6}
+.fade{opacity:0;animation:in 1s cubic-bezier(.2,.8,.2,1) forwards}
+.f2{animation-delay:.2s}.f3{animation-delay:.4s}.f4{animation-delay:.6s}
+@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.dot{animation:blink 2s ease-in-out infinite}@keyframes blink{50%{opacity:.25}}
+.draw{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 6s ease-in-out infinite}
+@keyframes draw{0%{stroke-dashoffset:900}50%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:-900}}
+.flow{stroke-dasharray:4 10;animation:flow 1.2s linear infinite}@keyframes flow{to{stroke-dashoffset:-28}}
+.pulse{animation:pulse 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.p2{animation-delay:.4s}.p3{animation-delay:.8s}.p4{animation-delay:1.2s}.p5{animation-delay:1.6s}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:.7}50%{transform:scale(1.3);opacity:1}}
+.spin{animation:spin 4s linear infinite;transform-origin:0 0}@keyframes spin{to{transform:rotate(360deg)}}
+.slide{animation:slide 5s ease-in-out infinite alternate}@keyframes slide{to{transform:translateX(150px)}}
+.bob{animation:bob 3s ease-in-out infinite alternate}@keyframes bob{to{transform:translateY(-14px)}}
+.wipe{animation:wipe 4s ease-in-out infinite alternate}@keyframes wipe{from{opacity:.2}to{opacity:.75}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.fade{opacity:1}.draw{stroke-dashoffset:0}}
+</style>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="url(#g)"/>
+  <g opacity=".07" stroke="#eef1f6"><path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200"/></g>
+  <g transform="translate(60 0)">
+    <g class="fade"><circle class="dot" cx="7" cy="70" r="6" fill="#1fd17f"/><text class="k" x="22" y="75">Localisation · Python</text></g>
+    <text class="t fade f2" x="0" y="140" style="font-size:50px">GPS to Local Coordinates</text>
+    <text class="s fade f3" x="0" y="180">Turning latitude and longitude into metres a vehicle can drive on</text>
+    <g class="fade f4" transform="translate(0 214)"><rect x="0" width="70" height="30" rx="15" fill="#3d7bff" fill-opacity=".14" stroke="#3d7bff" stroke-opacity=".55"/><text class="c" x="9" y="20">Python</text><rect x="80" width="62" height="30" rx="15" fill="#ffb400" fill-opacity=".14" stroke="#ffb400" stroke-opacity=".55"/><text class="c" x="89" y="20">NumPy</text><rect x="152" width="79" height="30" rx="15" fill="#1fd17f" fill-opacity=".14" stroke="#1fd17f" stroke-opacity=".55"/><text class="c" x="161" y="20">RTK GPS</text><rect x="241" width="79" height="30" rx="15" fill="#ff5c8a" fill-opacity=".14" stroke="#ff5c8a" stroke-opacity=".55"/><text class="c" x="250" y="20">Jupyter</text></g>
+  </g>
+  <g transform="translate(800 22)">
+<circle cx="110" cy="130" r="95" fill="none" stroke="#3d7bff" stroke-width="2"/>
+<ellipse cx="110" cy="130" rx="45" ry="95" fill="none" stroke="#3d7bff" opacity=".5"/>
+<path d="M15 130H205M30 80H190M30 180H190" stroke="#3d7bff" opacity=".5"/>
+<path class="flow" d="M150 95 C220 60 250 100 270 110" fill="none" stroke="#ffb400" stroke-width="2"/>
+<g transform="translate(260 60)"><path d="M0 120H90M0 120V20" stroke="#9aa3b2"/><path class="draw" d="M5 110 C25 70 40 90 55 50 S80 40 88 30" fill="none" stroke="#1fd17f" stroke-width="3"/></g>
+<circle cx="150" cy="95" r="6" fill="#ffb400" class="pulse"/></g>
+</svg>
