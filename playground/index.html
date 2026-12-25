@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Whose left is it? · coordinate frames you can drag</title>
+<meta name="description" content="One box, three sets of numbers: the world's, the robot's and the sensor's. Drag them around, find a hidden box from its numbers, then guess what broke. Runs in your browser.">
+<meta name="theme-color" content="#0b0e13">
+<link rel="canonical" href="https://sharathsrini.github.io/frames/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2311161e'/%3E%3Cg fill='none' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M7 25V9M7 25h16' stroke='%23fff'/%3E%3Cpath d='M15 17l3-11M15 17l11 3' stroke='%236ea0ff'/%3E%3C/g%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sharathsrini.github.io/frames/">
+<meta property="og:title" content="Whose left is it?">
+<meta property="og:description" content="One box, three sets of numbers. Drag the robot, find the hidden box, then guess which classic bug moved it.">
+<meta property="og:image" content="https://sharathsrini.github.io/frames/preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="A robot with a turned sensor and a box, with the box's position written in world, robot and sensor numbers.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="stage">
+  <canvas id="yard" tabindex="0" role="application" aria-label="A yard from above with a robot and a box. Arrow keys move the box, or the aim in the game. Q and E turn the robot. Enter answers."></canvas>
+  <p class="says" id="says" role="status"></p>
+</main>
+<aside>
+  <header>
+    <h1>Whose left is it?</h1>
+    <p class="intro">One box, three answers to “where is it?” <strong>Drag the box or the robot</strong> and watch which numbers change.</p>
+  </header>
+  <section class="modes" role="group" aria-label="What to do">
+    <button id="mode-look" aria-pressed="true">Look around</button>
+    <button id="mode-find" aria-pressed="false">Find the box</button>
+    <button id="mode-break" aria-pressed="false">What broke?</button>
+  </section>
+  <section class="views" id="views">
+    <div class="view world"><h2>World</h2><p id="v-world"></p><small id="s-world"></small></div>
+    <div class="view robot"><h2>Robot</h2><p id="v-robot"></p><small id="s-robot"></small></div>
+    <div class="view sensor"><h2>Sensor</h2><p id="v-sensor"></p><small id="s-sensor"></small></div>
+  </section>
+  <section class="dials" id="dials">
+    <label for="turn">Turn the robot <output id="turn-says" for="turn"></output></label>
+    <input id="turn" type="range" min="-180" max="180" step="5" value="30">
+    <label for="mount">Turn its sensor <output id="mount-says" for="mount"></output></label>
+    <input id="mount" type="range" min="-90" max="90" step="5" value="-40">
+  </section>
+  <section class="choices" id="choices" hidden></section>
+  <p class="score" id="score" hidden></p>
+  <button id="next" class="main" hidden>Next</button>
+  <p class="more"><strong>x</strong> is ahead and <strong>y</strong> is to the left, along each frame’s own arrows. <a href="https://github.com/sharathsrini/GPS_to_Local_Coordinates">The library behind it, and where shortcuts break</a>.</p>
+</aside>
+<script type="module" src="app.js"></script>
+</body>
+</html>
